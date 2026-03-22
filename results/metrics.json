@@ -1,0 +1,32 @@
+{
+  "Isolation Forest": {
+    "ROC-AUC": 0.8959,
+    "F1": 0.0714,
+    "Precision": 0.4138,
+    "Recall": 0.0391,
+    "False Alarm Rate": 0.0013
+  },
+  "Autoencoder": {
+    "ROC-AUC": 0.6325,
+    "F1": 0.1233,
+    "Precision": 0.0915,
+    "Recall": 0.1889,
+    "False Alarm Rate": 0.045
+  },
+  "Risk Ensemble": {
+    "ROC-AUC": 0.9057,
+    "F1": 0.2424,
+    "Precision": 0.7857,
+    "Recall": 0.1433,
+    "False Alarm Rate": 0.0009
+  },
+  "LSTM (RUL)": {
+    "RMSE": 38.8093,
+    "MAE": 35.9507,
+    "ROC-AUC": "\u2014",
+    "F1": "\u2014",
+    "Precision": "\u2014",
+    "Recall": "\u2014",
+    "False Alarm Rate": "\u2014"
+  }
+}
